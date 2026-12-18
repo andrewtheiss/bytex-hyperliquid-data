@@ -1,0 +1,9 @@
+# Large data files are published as GitHub Release assets, not committed.
+*.gz
+*.json.gz
+_partial/
+data/
+
+# Python
+__pycache__/
+*.pyc
